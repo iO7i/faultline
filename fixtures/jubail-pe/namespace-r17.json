@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "plant": "JUBAIL-PE-DEMO",
+  "revision": "R17",
+  "engineeringReferences": [
+    "FEED-BASIS",
+    "REACT-BASIS",
+    "RECYCLE-BASIS",
+    "DEGAS-BASIS",
+    "EXTRUDE-BASIS",
+    "HANDLING-BASIS"
+  ],
+  "points": [
+    {
+      "id": "SYNPE.FEED.METER.TELEMETRY.STATE",
+      "stage": "FEED",
+      "kind": "TELEMETRY",
+      "meaning": "Synthetic feed telemetry reference",
+      "dependsOn": ["FEED-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.DERIVED.STATE",
+      "stage": "REACT",
+      "kind": "DERIVED",
+      "meaning": "Synthetic react derived reference",
+      "dependsOn": ["REACT-BASIS"]
+    },
+    {
+      "id": "SYNPE.RECYCLE.RETURN.PROPOSAL.STATE",
+      "stage": "RECYCLE",
+      "kind": "PROPOSAL",
+      "meaning": "Synthetic recycle proposal reference",
+      "dependsOn": ["RECYCLE-BASIS"]
+    },
+    {
+      "id": "SYNPE.DEGAS.HOPPER.GATEWAY.STATE",
+      "stage": "DEGAS",
+      "kind": "GATEWAY",
+      "meaning": "Synthetic degas gateway reference",
+      "dependsOn": ["DEGAS-BASIS"]
+    },
+    {
+      "id": "SYNPE.EXTRUDE.SCREW.READBACK.STATE",
+      "stage": "EXTRUDE",
+      "kind": "READBACK",
+      "meaning": "Synthetic extrude readback reference",
+      "dependsOn": ["EXTRUDE-BASIS"]
+    },
+    {
+      "id": "SYNPE.HANDLING.SILO.QUALITY.STATE",
+      "stage": "HANDLING",
+      "kind": "QUALITY",
+      "meaning": "Synthetic handling quality reference",
+      "dependsOn": ["HANDLING-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.PROPOSAL.REFERENCE",
+      "stage": "REACT",
+      "kind": "PROPOSAL",
+      "meaning": "Synthetic reactor proposal reference",
+      "dependsOn": ["REACT-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.GATEWAY.REFERENCE",
+      "stage": "REACT",
+      "kind": "GATEWAY",
+      "meaning": "Synthetic reactor gateway reference",
+      "dependsOn": ["REACT-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.READBACK.REFERENCE",
+      "stage": "REACT",
+      "kind": "READBACK",
+      "meaning": "Synthetic reactor readback reference",
+      "dependsOn": ["REACT-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.QUALITY.REFERENCE",
+      "stage": "REACT",
+      "kind": "QUALITY",
+      "meaning": "Synthetic reactor quality reference",
+      "dependsOn": ["REACT-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.TIMESTAMP.REFERENCE",
+      "stage": "REACT",
+      "kind": "TIMESTAMP",
+      "meaning": "Synthetic reactor timestamp reference",
+      "dependsOn": ["REACT-BASIS"]
+    },
+    {
+      "id": "SYNPE.REACT.VESSEL.PROVENANCE.REFERENCE",
+      "stage": "REACT",
+      "kind": "PROVENANCE",
+      "meaning": "Synthetic reactor provenance reference",
+      "dependsOn": ["REACT-BASIS"]
+    }
+  ]
+}
